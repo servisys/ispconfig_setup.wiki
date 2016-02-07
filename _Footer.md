@@ -1,1 +1,1 @@
-Support here on this Git Project or write to temporini.matteo@gmail.com or visita us at www.temporini.net or www.servisys.it
+Support here on this Git Project or write to temporini.matteo@gmail.com or visit us at www.temporini.net or www.servisys.it
